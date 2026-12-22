@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A minimalist blog by Akein Dilkith exploring AI and design.">
+<title>Akein Dilkith</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;
+    font-family:Sora,system-ui,sans-serif;font-weight:300;color:#eef6ff;text-align:center;
+    background:#071538;overflow:hidden;
+  }
+  /* mixed blues, drifting slowly */
+  body::before{
+    content:"";position:fixed;inset:-25%;z-index:-1;
+    background:
+      radial-gradient(circle at 25% 30%,#2563eb 0,transparent 42%),
+      radial-gradient(circle at 75% 25%,#06b6d4 0,transparent 36%),
+      radial-gradient(circle at 70% 75%,#4f46e5 0,transparent 42%),
+      radial-gradient(circle at 25% 80%,#0c4a8f 0,transparent 40%);
+    filter:blur(40px);
+    animation:drift 16s ease-in-out infinite alternate;
+  }
+  @keyframes drift{to{transform:rotate(14deg) scale(1.1)}}
+  main{max-width:520px}
+  .name{font-weight:600;font-size:.95rem;color:#a5e8ff;margin-bottom:40px}
+  h1{font-size:clamp(2rem,7vw,3.4rem);font-weight:600;line-height:1.15;letter-spacing:-.02em}
+  p.text{margin-top:20px;line-height:1.8;color:#cfe0ff}
+  .bar{width:200px;height:3px;margin:48px auto 14px;border-radius:3px;background:#ffffff26;overflow:hidden}
+  .bar::after{
+    content:"";display:block;width:40%;height:100%;border-radius:3px;
+    background:linear-gradient(90deg,#22d3ee,#fff);
+    animation:load 1.8s ease-in-out infinite;
+  }
+  @keyframes load{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
+  .status{font-size:.85rem;color:#a9c4f5}
+  @media (prefers-reduced-motion:reduce){body::before,.bar::after{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="name">Akein Dilkith</div>
+  <h1>We’re polishing things up</h1>
+  <p class="text">The terminal is undergoing scheduled optimization for a better experience.</p>
+  <div class="bar" aria-hidden="true"></div>
+  <p class="status" role="status">Optimizing</p>
+</main>
+</body>
+</html>
